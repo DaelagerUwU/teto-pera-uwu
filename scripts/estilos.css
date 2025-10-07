@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff 0%, #e53935 40%, #43a047 100%);
+    color: #222;
+}
+
+header {
+    background: linear-gradient(90deg, #e53935 0%, #fff 60%, #43a047 100%);
+    padding: 1em 0;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    margin: 0;
+    padding: 0 2em;
+}
+
+nav li a {
+    color: rgb(20, 20, 20);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav li a:hover {
+    background: #43a047;
+    color: #fff;
+}
+
+main {
+    background-image: url("assets/Picsart_25-10-07_10-41-34-237.jpg");
+    background-size: cover;
+    /* Ajusta la imagen al tamaño del fondo */
+    background-position: center;
+    /* Centra la imagen */
+    background-repeat: no-repeat;
+    /* Evita que se repita */
+    background: linear-gradient(135deg, #fff 60%, #bdbdbd 100%);
+    padding: 2em;
+    border-radius: 15px;
+    margin: 2em;
+    box-shadow: 0 4px 16px rgba(67, 160, 71, 0.1);
+}
+
+h1,
+h2 {
+    color: #e53935;
+}
+
+select {
+    width: 100%;
+    padding: 0.7em;
+    border-radius: 8px;
+    border: 1px solid #43a047;
+    background: linear-gradient(90deg, #fff 60%, #43a047 100%);
+    color: #222;
+    font-size: 1em;
+    margin-bottom: 1em;
+}
+
+option {
+    color: #222;
+}
+
+footer {
+    background: linear-gradient(90deg, #43a047 0%, #e53935 100%);
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 2em;
+}
